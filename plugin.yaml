@@ -1,0 +1,10 @@
+name: industrial-data-inference
+kind: model-provider
+version: 0.1.0
+description: Industrial Data Inference (IDE) — open models on Canadian GPUs, OpenAI-compatible, pay per token
+license: MIT
+author: Industrial Data Enterprises Inc.
+homepage: https://infer.industrialdata.ca
+requires_env:
+  - IDE_API_KEY
+requires_hermes: ">=1.0.3"
